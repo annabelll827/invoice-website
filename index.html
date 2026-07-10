@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ku" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invoice System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>سیستەمی وەسڵ</h1>
+
+    <div class="invoice-info">
+
+        <input type="text" id="customer" placeholder="ناوی کڕیار">
+
+        <input type="text" id="company" placeholder="ناوی فرۆشگا">
+
+    </div>
+
+
+    <div class="product-box">
+
+        <h2>زیادکردنی کاڵا</h2>
+
+        <input type="text" id="productName" placeholder="ناوی کاڵا">
+
+        <input type="number" id="price" placeholder="نرخ">
+
+        <input type="number" id="quantity" placeholder="ژمارە">
+
+        <button onclick="addProduct()">
+            زیادکردن
+        </button>
+
+    </div>
+
+
+    <table>
+
+        <thead>
+            <tr>
+                <th>کاڵا</th>
+                <th>نرخ</th>
+                <th>ژمارە</th>
+                <th>کۆ</th>
+                <th>کردار</th>
+            </tr>
+        </thead>
+
+
+        <tbody id="invoiceTable">
+
+        </tbody>
+
+    </table>
+
+
+    <h2>
+        کۆی گشتی:
+        $<span id="total">0</span>
+    </h2>
+
+
+    <button onclick="printInvoice()">
+        چاپکردنی وەسڵ
+    </button>
+
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
